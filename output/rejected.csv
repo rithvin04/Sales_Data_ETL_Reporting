@@ -1,0 +1,5 @@
+sale_id,region,reason
+BAD0,North,Invalid date or product/quantity/discount
+BAD1,South,Invalid date or product/quantity/discount
+BAD2,East,Invalid date or product/quantity/discount
+BAD3,West,Invalid date or product/quantity/discount

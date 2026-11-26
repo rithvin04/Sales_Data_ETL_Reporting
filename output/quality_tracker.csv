@@ -1,0 +1,5 @@
+check,expected,actual,status
+Raw rows,5024,5024,PASS
+Duplicate rows,20,20,PASS
+Rejected rows,4,4,PASS
+Clean rows,5000,5000,PASS

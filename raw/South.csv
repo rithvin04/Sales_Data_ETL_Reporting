@@ -1,0 +1,1257 @@
+sale_id,sale_date,region,product_id,category,quantity,discount_pct
+S01251,11/04/2025,South,P02,services ,3,5
+S01252,05/01/2025,South,P02,Services,3,15
+S01253,10/03/2025,South,P02,Services,6,15
+S01254,09/05/2025,South,P02,Services,1,15
+S01255,20/12/2025,South,P01,Software,3,0
+S01256,11/05/2025,South,P01,Software,8,0
+S01257,21/06/2025,South,P02,Services,5,10
+S01258,14/10/2025,South,P02,services ,5,10
+S01259,30/07/2025,South,P01,Software,2,10
+S01260,07/11/2025,South,P03,Hardware,4,5
+S01261,01/07/2025,South,P02,Services,6,15
+S01262,17/08/2025,South,P03,Hardware,2,15
+S01263,27/05/2025,South,P03,Hardware,8,5
+S01264,24/11/2025,South,P01,Software,6,15
+S01265,10/11/2025,South,P03,hardware ,7,0
+S01266,24/03/2025,South,P01,Software,6,5
+S01267,12/06/2025,South,P02,Services,5,10
+S01268,27/11/2025,South,P03,Hardware,7,10
+S01269,05/07/2025,South,P02,Services,8,15
+S01270,05/04/2025,South,P01,Software,1,5
+S01271,01/05/2025,South,P03,Hardware,5,0
+S01272,27/03/2025,South,P01,software ,7,0
+S01273,02/02/2025,South,P01,Software,8,0
+S01274,23/07/2025,South,P01,Software,2,0
+S01275,13/11/2025,South,P02,Services,3,0
+S01276,19/07/2025,South,P03,Hardware,5,5
+S01277,26/05/2025,South,P01,Software,8,5
+S01278,27/09/2025,South,P01,Software,3,0
+S01279,06/12/2025,South,P01,software ,6,10
+S01280,28/08/2025,South,P02,Services,5,15
+S01281,24/12/2025,South,P01,Software,3,15
+S01282,22/11/2025,South,P03,Hardware,7,10
+S01283,04/09/2025,South,P02,Services,4,0
+S01284,07/06/2025,South,P02,Services,6,15
+S01285,21/03/2025,South,P02,Services,5,0
+S01286,25/09/2025,South,P01,software ,3,10
+S01287,29/08/2025,South,P02,Services,1,15
+S01288,03/06/2025,South,P02,Services,1,15
+S01289,02/11/2025,South,P02,Services,4,0
+S01290,11/07/2025,South,P03,Hardware,4,15
+S01291,12/08/2025,South,P03,Hardware,7,5
+S01292,27/11/2025,South,P01,Software,7,15
+S01293,15/05/2025,South,P01,software ,2,15
+S01294,03/05/2025,South,P03,Hardware,5,10
+S01295,30/09/2025,South,P03,Hardware,5,15
+S01296,05/02/2025,South,P01,Software,3,5
+S01297,26/02/2025,South,P02,Services,8,15
+S01298,25/12/2025,South,P02,Services,8,5
+S01299,10/01/2025,South,P02,Services,3,0
+S01300,12/01/2025,South,P03,hardware ,3,0
+S01301,18/05/2025,South,P02,Services,3,15
+S01302,05/01/2025,South,P03,Hardware,4,0
+S01303,08/01/2025,South,P01,Software,8,5
+S01304,04/08/2025,South,P02,Services,5,15
+S01305,26/08/2025,South,P02,Services,1,10
+S01306,16/03/2025,South,P01,Software,1,10
+S01307,06/02/2025,South,P02,services ,8,5
+S01308,09/05/2025,South,P01,Software,7,0
+S01309,08/05/2025,South,P01,Software,7,15
+S01310,18/01/2025,South,P01,Software,4,15
+S01311,18/02/2025,South,P03,Hardware,4,15
+S01312,15/12/2025,South,P02,Services,5,10
+S01313,19/11/2025,South,P01,Software,1,0
+S01314,04/09/2025,South,P02,services ,5,5
+S01315,27/01/2025,South,P02,Services,4,0
+S01316,21/11/2025,South,P01,Software,7,10
+S01317,27/03/2025,South,P01,Software,5,0
+S01318,05/05/2025,South,P02,Services,1,0
+S01319,20/12/2025,South,P03,Hardware,8,5
+S01320,15/02/2025,South,P02,Services,4,5
+S01321,16/02/2025,South,P02,services ,6,0
+S01322,02/07/2025,South,P01,Software,3,0
+S01323,07/09/2025,South,P01,Software,4,10
+S01324,27/11/2025,South,P03,Hardware,6,15
+S01325,09/04/2025,South,P03,Hardware,1,15
+S01326,10/03/2025,South,P02,Services,5,0
+S01327,28/12/2025,South,P02,Services,8,10
+S01328,23/12/2025,South,P03,hardware ,8,5
+S01329,06/04/2025,South,P03,Hardware,6,10
+S01330,28/08/2025,South,P03,Hardware,5,5
+S01331,29/09/2025,South,P01,Software,3,15
+S01332,15/05/2025,South,P02,Services,6,15
+S01333,23/11/2025,South,P01,Software,7,5
+S01334,14/11/2025,South,P01,Software,6,5
+S01335,02/02/2025,South,P02,services ,7,5
+S01336,16/12/2025,South,P03,Hardware,8,5
+S01337,25/05/2025,South,P03,Hardware,6,15
+S01338,14/06/2025,South,P03,Hardware,2,0
+S01339,04/12/2025,South,P03,Hardware,2,0
+S01340,02/04/2025,South,P01,Software,1,5
+S01341,06/09/2025,South,P01,Software,4,0
+S01342,20/10/2025,South,P01,software ,7,15
+S01343,16/11/2025,South,P03,Hardware,5,0
+S01344,24/04/2025,South,P02,Services,2,0
+S01345,02/12/2025,South,P01,Software,8,0
+S01346,24/11/2025,South,P02,Services,1,10
+S01347,01/08/2025,South,P03,Hardware,6,0
+S01348,17/05/2025,South,P03,Hardware,1,0
+S01349,09/02/2025,South,P02,services ,4,0
+S01350,29/04/2025,South,P01,Software,7,5
+S01351,27/09/2025,South,P01,Software,4,5
+S01352,13/10/2025,South,P03,Hardware,7,0
+S01353,23/10/2025,South,P03,Hardware,6,15
+S01354,07/12/2025,South,P03,Hardware,7,0
+S01355,03/04/2025,South,P01,Software,7,10
+S01356,22/03/2025,South,P03,hardware ,8,10
+S01357,09/10/2025,South,P02,Services,6,10
+S01358,21/11/2025,South,P02,Services,7,10
+S01359,04/05/2025,South,P03,Hardware,4,15
+S01360,11/05/2025,South,P03,Hardware,6,15
+S01361,23/07/2025,South,P02,Services,1,0
+S01362,02/11/2025,South,P02,Services,1,5
+S01363,04/01/2025,South,P02,services ,5,5
+S01364,11/06/2025,South,P01,Software,1,10
+S01365,19/09/2025,South,P03,Hardware,3,0
+S01366,24/08/2025,South,P01,Software,6,5
+S01367,16/05/2025,South,P01,Software,6,5
+S01368,12/05/2025,South,P01,Software,5,0
+S01369,24/07/2025,South,P03,Hardware,4,0
+S01370,16/06/2025,South,P03,hardware ,8,5
+S01371,20/12/2025,South,P02,Services,2,10
+S01372,23/10/2025,South,P01,Software,7,0
+S01373,21/06/2025,South,P01,Software,6,15
+S01374,03/03/2025,South,P02,Services,4,0
+S01375,20/11/2025,South,P03,Hardware,7,0
+S01376,26/09/2025,South,P02,Services,1,10
+S01377,17/10/2025,South,P03,hardware ,3,10
+S01378,24/12/2025,South,P03,Hardware,4,5
+S01379,11/12/2025,South,P01,Software,7,15
+S01380,22/10/2025,South,P03,Hardware,2,5
+S01381,29/05/2025,South,P02,Services,7,5
+S01382,22/06/2025,South,P01,Software,2,15
+S01383,26/01/2025,South,P03,Hardware,7,10
+S01384,24/07/2025,South,P01,software ,7,5
+S01385,04/09/2025,South,P01,Software,4,15
+S01386,30/11/2025,South,P02,Services,4,5
+S01387,06/02/2025,South,P01,Software,5,15
+S01388,17/12/2025,South,P02,Services,2,0
+S01389,31/07/2025,South,P03,Hardware,7,10
+S01390,08/04/2025,South,P02,Services,6,10
+S01391,02/12/2025,South,P03,hardware ,1,10
+S01392,29/06/2025,South,P01,Software,8,5
+S01393,23/01/2025,South,P02,Services,4,5
+S01394,11/07/2025,South,P03,Hardware,3,0
+S01395,28/01/2025,South,P01,Software,4,5
+S01396,08/01/2025,South,P02,Services,6,0
+S01397,19/08/2025,South,P02,Services,8,0
+S01398,18/04/2025,South,P02,services ,4,5
+S01399,25/09/2025,South,P03,Hardware,5,15
+S01400,14/03/2025,South,P03,Hardware,1,15
+S01401,06/12/2025,South,P03,Hardware,1,10
+S01402,31/01/2025,South,P01,Software,5,5
+S01403,13/11/2025,South,P03,Hardware,5,0
+S01404,02/12/2025,South,P02,Services,1,0
+S01405,05/12/2025,South,P02,services ,5,10
+S01406,10/01/2025,South,P01,Software,5,15
+S01407,14/07/2025,South,P01,Software,2,10
+S01408,02/11/2025,South,P02,Services,2,5
+S01409,14/09/2025,South,P01,Software,8,0
+S01410,07/05/2025,South,P01,Software,5,10
+S01411,21/07/2025,South,P02,Services,3,0
+S01412,17/12/2025,South,P02,services ,6,10
+S01413,04/06/2025,South,P03,Hardware,4,10
+S01414,17/11/2025,South,P01,Software,5,15
+S01415,12/10/2025,South,P01,Software,5,5
+S01416,24/06/2025,South,P01,Software,7,5
+S01417,15/07/2025,South,P01,Software,4,15
+S01418,21/10/2025,South,P01,Software,3,15
+S01419,06/11/2025,South,P02,services ,6,15
+S01420,09/03/2025,South,P03,Hardware,4,5
+S01421,05/10/2025,South,P03,Hardware,4,5
+S01422,19/12/2025,South,P02,Services,3,15
+S01423,02/12/2025,South,P01,Software,3,10
+S01424,13/10/2025,South,P01,Software,2,5
+S01425,16/03/2025,South,P02,Services,1,10
+S01426,30/07/2025,South,P02,services ,5,15
+S01427,23/11/2025,South,P03,Hardware,5,5
+S01428,24/02/2025,South,P01,Software,3,5
+S01429,10/11/2025,South,P01,Software,5,5
+S01430,29/04/2025,South,P03,Hardware,4,0
+S01431,10/02/2025,South,P02,Services,8,5
+S01432,06/11/2025,South,P03,Hardware,8,10
+S01433,18/07/2025,South,P01,software ,8,15
+S01434,25/03/2025,South,P01,Software,4,5
+S01435,29/07/2025,South,P01,Software,1,10
+S01436,24/04/2025,South,P02,Services,4,5
+S01437,01/04/2025,South,P01,Software,8,15
+S01438,16/06/2025,South,P03,Hardware,8,5
+S01439,27/07/2025,South,P02,Services,1,15
+S01440,10/06/2025,South,P03,hardware ,7,0
+S01441,25/02/2025,South,P03,Hardware,8,15
+S01442,06/05/2025,South,P01,Software,7,0
+S01443,18/07/2025,South,P03,Hardware,1,5
+S01444,14/08/2025,South,P02,Services,7,10
+S01445,25/08/2025,South,P02,Services,3,15
+S01446,10/11/2025,South,P02,Services,1,5
+S01447,27/11/2025,South,P02,services ,8,0
+S01448,14/09/2025,South,P03,Hardware,2,5
+S01449,23/12/2025,South,P03,Hardware,3,15
+S01450,15/06/2025,South,P02,Services,8,0
+S01451,21/08/2025,South,P01,Software,4,15
+S01452,09/05/2025,South,P01,Software,6,5
+S01453,05/03/2025,South,P03,Hardware,2,0
+S01454,19/08/2025,South,P03,hardware ,6,0
+S01455,29/12/2025,South,P03,Hardware,7,5
+S01456,09/10/2025,South,P02,Services,7,0
+S01457,21/06/2025,South,P01,Software,3,5
+S01458,02/04/2025,South,P01,Software,1,15
+S01459,08/06/2025,South,P02,Services,8,10
+S01460,03/04/2025,South,P03,Hardware,2,5
+S01461,02/01/2025,South,P01,software ,5,0
+S01462,12/09/2025,South,P02,Services,8,0
+S01463,10/09/2025,South,P03,Hardware,4,5
+S01464,04/12/2025,South,P03,Hardware,8,15
+S01465,15/08/2025,South,P02,Services,2,0
+S01466,08/10/2025,South,P01,Software,5,5
+S01467,05/04/2025,South,P01,Software,3,0
+S01468,28/06/2025,South,P03,hardware ,1,5
+S01469,08/12/2025,South,P01,Software,5,10
+S01470,26/01/2025,South,P01,Software,2,15
+S01471,24/03/2025,South,P01,Software,5,5
+S01472,24/10/2025,South,P02,Services,6,0
+S01473,03/06/2025,South,P01,Software,6,10
+S01474,04/02/2025,South,P02,Services,7,0
+S01475,30/08/2025,South,P02,services ,3,0
+S01476,21/05/2025,South,P03,Hardware,6,15
+S01477,18/04/2025,South,P03,Hardware,4,0
+S01478,20/10/2025,South,P01,Software,2,15
+S01479,19/12/2025,South,P03,Hardware,5,15
+S01480,12/06/2025,South,P03,Hardware,5,10
+S01481,11/11/2025,South,P01,Software,8,15
+S01482,03/04/2025,South,P02,services ,4,10
+S01483,01/01/2025,South,P01,Software,2,0
+S01484,17/11/2025,South,P02,Services,2,5
+S01485,01/08/2025,South,P03,Hardware,7,0
+S01486,29/06/2025,South,P02,Services,4,0
+S01487,14/04/2025,South,P03,Hardware,5,10
+S01488,07/06/2025,South,P01,Software,5,10
+S01489,28/02/2025,South,P01,software ,6,10
+S01490,19/10/2025,South,P02,Services,1,5
+S01491,19/06/2025,South,P01,Software,6,15
+S01492,19/01/2025,South,P02,Services,3,15
+S01493,18/11/2025,South,P01,Software,8,10
+S01494,31/07/2025,South,P02,Services,1,10
+S01495,14/12/2025,South,P03,Hardware,6,0
+S01496,23/10/2025,South,P01,software ,6,10
+S01497,18/03/2025,South,P01,Software,5,0
+S01498,12/07/2025,South,P02,Services,3,15
+S01499,01/11/2025,South,P01,Software,2,10
+S01500,11/06/2025,South,P03,Hardware,1,10
+S01501,14/02/2025,South,P02,Services,8,5
+S01502,20/08/2025,South,P02,Services,5,5
+S01503,04/06/2025,South,P03,hardware ,3,0
+S01504,20/01/2025,South,P02,Services,4,0
+S01505,17/09/2025,South,P02,Services,1,15
+S01506,20/03/2025,South,P03,Hardware,4,10
+S01507,26/09/2025,South,P02,Services,5,10
+S01508,20/02/2025,South,P01,Software,3,5
+S01509,19/01/2025,South,P03,Hardware,8,15
+S01510,25/09/2025,South,P03,hardware ,2,0
+S01511,23/01/2025,South,P02,Services,2,10
+S01512,24/01/2025,South,P02,Services,2,10
+S01513,23/10/2025,South,P01,Software,5,5
+S01514,13/04/2025,South,P02,Services,4,10
+S01515,30/09/2025,South,P02,Services,6,15
+S01516,02/03/2025,South,P03,Hardware,5,5
+S01517,21/05/2025,South,P01,software ,2,0
+S01518,14/10/2025,South,P03,Hardware,2,5
+S01519,29/06/2025,South,P03,Hardware,6,10
+S01520,27/12/2025,South,P01,Software,5,5
+S01521,06/02/2025,South,P01,Software,5,10
+S01522,16/08/2025,South,P03,Hardware,1,5
+S01523,30/08/2025,South,P01,Software,1,0
+S01524,28/01/2025,South,P02,services ,2,15
+S01525,02/04/2025,South,P02,Services,8,10
+S01526,20/06/2025,South,P02,Services,4,0
+S01527,18/10/2025,South,P02,Services,3,0
+S01528,28/08/2025,South,P03,Hardware,2,15
+S01529,17/12/2025,South,P02,Services,8,15
+S01530,25/04/2025,South,P01,Software,3,10
+S01531,20/07/2025,South,P02,services ,3,10
+S01532,21/08/2025,South,P02,Services,8,0
+S01533,01/09/2025,South,P01,Software,2,10
+S01534,25/08/2025,South,P02,Services,3,10
+S01535,06/11/2025,South,P02,Services,3,0
+S01536,24/02/2025,South,P02,Services,6,0
+S01537,30/09/2025,South,P02,Services,8,15
+S01538,31/07/2025,South,P03,hardware ,4,5
+S01539,23/03/2025,South,P03,Hardware,8,15
+S01540,24/06/2025,South,P01,Software,4,15
+S01541,18/10/2025,South,P02,Services,6,5
+S01542,06/12/2025,South,P01,Software,2,15
+S01543,31/10/2025,South,P01,Software,8,10
+S01544,19/02/2025,South,P03,Hardware,8,5
+S01545,27/07/2025,South,P02,services ,2,0
+S01546,02/11/2025,South,P03,Hardware,7,10
+S01547,27/11/2025,South,P02,Services,1,0
+S01548,13/03/2025,South,P01,Software,1,5
+S01549,18/03/2025,South,P03,Hardware,8,10
+S01550,12/11/2025,South,P02,Services,8,5
+S01551,15/12/2025,South,P01,Software,6,10
+S01552,14/12/2025,South,P03,hardware ,5,15
+S01553,26/06/2025,South,P03,Hardware,2,0
+S01554,19/09/2025,South,P03,Hardware,7,5
+S01555,01/02/2025,South,P02,Services,6,0
+S01556,27/12/2025,South,P01,Software,6,0
+S01557,16/01/2025,South,P02,Services,4,15
+S01558,30/10/2025,South,P03,Hardware,7,10
+S01559,15/07/2025,South,P03,hardware ,7,15
+S01560,07/10/2025,South,P02,Services,4,5
+S01561,13/03/2025,South,P02,Services,4,15
+S01562,02/08/2025,South,P02,Services,3,10
+S01563,06/03/2025,South,P03,Hardware,3,0
+S01564,28/11/2025,South,P01,Software,1,5
+S01565,07/09/2025,South,P03,Hardware,7,5
+S01566,12/03/2025,South,P01,software ,7,15
+S01567,06/11/2025,South,P03,Hardware,7,5
+S01568,18/09/2025,South,P02,Services,7,15
+S01569,01/07/2025,South,P02,Services,4,5
+S01570,06/11/2025,South,P02,Services,1,15
+S01571,02/05/2025,South,P03,Hardware,5,15
+S01572,23/10/2025,South,P03,Hardware,6,0
+S01573,18/10/2025,South,P01,software ,8,10
+S01574,25/10/2025,South,P01,Software,8,0
+S01575,27/09/2025,South,P01,Software,5,15
+S01576,10/02/2025,South,P03,Hardware,2,5
+S01577,19/11/2025,South,P02,Services,2,10
+S01578,28/01/2025,South,P03,Hardware,6,0
+S01579,21/08/2025,South,P02,Services,8,10
+S01580,30/06/2025,South,P02,services ,5,10
+S01581,19/01/2025,South,P01,Software,5,10
+S01582,19/11/2025,South,P01,Software,8,5
+S01583,27/01/2025,South,P03,Hardware,5,0
+S01584,06/09/2025,South,P02,Services,2,5
+S01585,09/02/2025,South,P03,Hardware,5,10
+S01586,12/11/2025,South,P01,Software,5,10
+S01587,08/01/2025,South,P02,services ,2,5
+S01588,19/03/2025,South,P03,Hardware,8,10
+S01589,14/05/2025,South,P01,Software,4,15
+S01590,28/09/2025,South,P01,Software,1,10
+S01591,16/03/2025,South,P01,Software,3,15
+S01592,16/07/2025,South,P02,Services,4,15
+S01593,23/11/2025,South,P03,Hardware,3,5
+S01594,26/06/2025,South,P03,hardware ,1,10
+S01595,27/01/2025,South,P01,Software,3,15
+S01596,01/09/2025,South,P02,Services,5,15
+S01597,30/09/2025,South,P03,Hardware,4,15
+S01598,28/12/2025,South,P03,Hardware,7,15
+S01599,16/03/2025,South,P02,Services,7,0
+S01600,18/08/2025,South,P02,Services,7,10
+S01601,16/12/2025,South,P03,hardware ,1,0
+S01602,23/11/2025,South,P03,Hardware,6,15
+S01603,30/11/2025,South,P03,Hardware,5,10
+S01604,17/05/2025,South,P02,Services,2,10
+S01605,27/10/2025,South,P03,Hardware,7,15
+S01606,04/05/2025,South,P03,Hardware,4,10
+S01607,20/12/2025,South,P03,Hardware,3,10
+S01608,06/01/2025,South,P03,hardware ,1,0
+S01609,30/07/2025,South,P01,Software,2,0
+S01610,17/08/2025,South,P03,Hardware,6,5
+S01611,26/05/2025,South,P03,Hardware,5,5
+S01612,13/01/2025,South,P01,Software,2,0
+S01613,03/12/2025,South,P03,Hardware,4,0
+S01614,03/03/2025,South,P03,Hardware,2,5
+S01615,03/12/2025,South,P02,services ,3,0
+S01616,05/04/2025,South,P03,Hardware,5,10
+S01617,05/12/2025,South,P02,Services,2,15
+S01618,07/08/2025,South,P02,Services,6,10
+S01619,07/02/2025,South,P01,Software,5,0
+S01620,18/07/2025,South,P02,Services,6,0
+S01621,16/05/2025,South,P02,Services,3,15
+S01622,09/09/2025,South,P01,software ,4,15
+S01623,27/11/2025,South,P01,Software,8,0
+S01624,04/10/2025,South,P01,Software,7,5
+S01625,26/11/2025,South,P03,Hardware,2,15
+S01626,13/05/2025,South,P03,Hardware,2,0
+S01627,06/02/2025,South,P01,Software,5,15
+S01628,12/09/2025,South,P01,Software,3,0
+S01629,07/12/2025,South,P01,software ,7,10
+S01630,25/12/2025,South,P01,Software,6,15
+S01631,02/01/2025,South,P03,Hardware,8,15
+S01632,26/07/2025,South,P02,Services,2,5
+S01633,16/07/2025,South,P01,Software,8,0
+S01634,02/10/2025,South,P03,Hardware,6,10
+S01635,05/06/2025,South,P03,Hardware,7,0
+S01636,28/11/2025,South,P03,hardware ,2,10
+S01637,24/06/2025,South,P03,Hardware,2,15
+S01638,28/11/2025,South,P02,Services,4,5
+S01639,21/01/2025,South,P03,Hardware,7,5
+S01640,23/12/2025,South,P02,Services,7,0
+S01641,19/12/2025,South,P03,Hardware,6,15
+S01642,20/11/2025,South,P01,Software,8,5
+S01643,19/01/2025,South,P01,software ,4,0
+S01644,31/10/2025,South,P03,Hardware,4,15
+S01645,02/02/2025,South,P02,Services,5,15
+S01646,19/08/2025,South,P03,Hardware,1,0
+S01647,29/01/2025,South,P02,Services,6,0
+S01648,02/03/2025,South,P02,Services,4,15
+S01649,02/10/2025,South,P03,Hardware,3,5
+S01650,19/01/2025,South,P01,software ,3,15
+S01651,10/01/2025,South,P03,Hardware,8,0
+S01652,26/12/2025,South,P01,Software,3,0
+S01653,20/11/2025,South,P01,Software,1,10
+S01654,22/08/2025,South,P01,Software,3,0
+S01655,28/02/2025,South,P01,Software,8,5
+S01656,14/04/2025,South,P01,Software,7,10
+S01657,14/12/2025,South,P03,hardware ,7,10
+S01658,17/12/2025,South,P01,Software,3,10
+S01659,24/01/2025,South,P01,Software,3,10
+S01660,03/03/2025,South,P01,Software,5,5
+S01661,28/03/2025,South,P02,Services,6,5
+S01662,05/05/2025,South,P02,Services,1,5
+S01663,20/11/2025,South,P01,Software,7,5
+S01664,07/09/2025,South,P01,software ,2,0
+S01665,02/04/2025,South,P01,Software,2,10
+S01666,22/12/2025,South,P02,Services,8,5
+S01667,15/03/2025,South,P01,Software,5,15
+S01668,03/05/2025,South,P02,Services,3,0
+S01669,03/04/2025,South,P03,Hardware,8,0
+S01670,04/06/2025,South,P03,Hardware,6,15
+S01671,13/10/2025,South,P01,software ,4,5
+S01672,29/09/2025,South,P01,Software,2,10
+S01673,17/09/2025,South,P03,Hardware,4,15
+S01674,04/12/2025,South,P03,Hardware,4,10
+S01675,10/04/2025,South,P01,Software,2,5
+S01676,31/08/2025,South,P03,Hardware,8,5
+S01677,10/12/2025,South,P01,Software,1,0
+S01678,06/07/2025,South,P03,hardware ,5,5
+S01679,09/05/2025,South,P02,Services,6,15
+S01680,23/02/2025,South,P01,Software,1,5
+S01681,15/01/2025,South,P01,Software,8,0
+S01682,01/05/2025,South,P01,Software,8,10
+S01683,12/04/2025,South,P02,Services,6,5
+S01684,16/06/2025,South,P01,Software,4,0
+S01685,31/07/2025,South,P01,software ,4,15
+S01686,07/02/2025,South,P01,Software,8,15
+S01687,12/08/2025,South,P01,Software,3,5
+S01688,21/08/2025,South,P03,Hardware,3,15
+S01689,11/03/2025,South,P02,Services,8,5
+S01690,03/07/2025,South,P03,Hardware,5,5
+S01691,07/03/2025,South,P02,Services,1,0
+S01692,11/03/2025,South,P02,services ,2,15
+S01693,03/08/2025,South,P02,Services,3,10
+S01694,01/06/2025,South,P01,Software,3,5
+S01695,11/10/2025,South,P03,Hardware,4,0
+S01696,25/09/2025,South,P02,Services,8,5
+S01697,31/08/2025,South,P03,Hardware,8,10
+S01698,08/08/2025,South,P01,Software,4,5
+S01699,11/08/2025,South,P02,services ,4,5
+S01700,03/01/2025,South,P03,Hardware,7,0
+S01701,29/08/2025,South,P01,Software,1,15
+S01702,21/07/2025,South,P03,Hardware,8,0
+S01703,11/09/2025,South,P02,Services,4,0
+S01704,07/01/2025,South,P03,Hardware,7,5
+S01705,03/07/2025,South,P01,Software,5,5
+S01706,16/02/2025,South,P03,hardware ,1,15
+S01707,06/06/2025,South,P03,Hardware,3,15
+S01708,26/10/2025,South,P03,Hardware,1,15
+S01709,12/03/2025,South,P02,Services,7,5
+S01710,17/11/2025,South,P02,Services,8,0
+S01711,06/02/2025,South,P03,Hardware,7,10
+S01712,17/01/2025,South,P03,Hardware,5,15
+S01713,24/12/2025,South,P02,services ,4,0
+S01714,21/06/2025,South,P03,Hardware,1,10
+S01715,26/02/2025,South,P01,Software,7,10
+S01716,13/11/2025,South,P02,Services,1,10
+S01717,31/03/2025,South,P02,Services,2,5
+S01718,21/06/2025,South,P01,Software,4,0
+S01719,02/09/2025,South,P03,Hardware,4,5
+S01720,30/06/2025,South,P02,services ,5,15
+S01721,28/01/2025,South,P02,Services,2,10
+S01722,20/08/2025,South,P02,Services,8,0
+S01723,30/12/2025,South,P02,Services,5,15
+S01724,08/07/2025,South,P03,Hardware,2,5
+S01725,14/02/2025,South,P02,Services,2,15
+S01726,28/05/2025,South,P01,Software,2,0
+S01727,22/05/2025,South,P01,software ,2,5
+S01728,19/03/2025,South,P02,Services,4,0
+S01729,02/08/2025,South,P02,Services,3,15
+S01730,04/08/2025,South,P02,Services,8,0
+S01731,07/04/2025,South,P02,Services,2,0
+S01732,24/09/2025,South,P01,Software,6,15
+S01733,25/06/2025,South,P03,Hardware,6,15
+S01734,07/12/2025,South,P03,hardware ,8,15
+S01735,18/10/2025,South,P02,Services,3,10
+S01736,14/05/2025,South,P01,Software,4,15
+S01737,28/05/2025,South,P02,Services,1,5
+S01738,26/05/2025,South,P02,Services,8,5
+S01739,24/03/2025,South,P03,Hardware,5,5
+S01740,29/12/2025,South,P01,Software,3,5
+S01741,01/03/2025,South,P01,software ,1,10
+S01742,06/03/2025,South,P03,Hardware,8,10
+S01743,05/04/2025,South,P02,Services,4,0
+S01744,12/06/2025,South,P03,Hardware,6,5
+S01745,18/08/2025,South,P02,Services,3,10
+S01746,13/01/2025,South,P01,Software,7,15
+S01747,23/08/2025,South,P01,Software,6,5
+S01748,07/10/2025,South,P01,software ,6,10
+S01749,29/05/2025,South,P02,Services,3,15
+S01750,19/12/2025,South,P02,Services,2,15
+S01751,13/03/2025,South,P01,Software,2,10
+S01752,25/07/2025,South,P01,Software,4,15
+S01753,17/02/2025,South,P02,Services,6,0
+S01754,25/11/2025,South,P03,Hardware,4,5
+S01755,11/04/2025,South,P02,services ,1,0
+S01756,17/08/2025,South,P03,Hardware,2,15
+S01757,09/09/2025,South,P01,Software,6,0
+S01758,04/07/2025,South,P03,Hardware,7,5
+S01759,07/08/2025,South,P03,Hardware,6,15
+S01760,07/01/2025,South,P02,Services,5,10
+S01761,07/06/2025,South,P02,Services,8,0
+S01762,16/08/2025,South,P01,software ,7,15
+S01763,25/03/2025,South,P02,Services,7,15
+S01764,28/10/2025,South,P01,Software,2,5
+S01765,05/06/2025,South,P01,Software,8,10
+S01766,30/10/2025,South,P01,Software,7,0
+S01767,29/07/2025,South,P01,Software,5,15
+S01768,12/10/2025,South,P01,Software,8,5
+S01769,06/04/2025,South,P01,software ,7,10
+S01770,09/09/2025,South,P03,Hardware,1,10
+S01771,05/06/2025,South,P03,Hardware,8,15
+S01772,14/01/2025,South,P01,Software,1,5
+S01773,03/06/2025,South,P02,Services,8,0
+S01774,07/12/2025,South,P03,Hardware,5,15
+S01775,09/09/2025,South,P01,Software,4,0
+S01776,22/05/2025,South,P01,software ,8,0
+S01777,05/07/2025,South,P03,Hardware,8,15
+S01778,18/11/2025,South,P02,Services,8,0
+S01779,20/09/2025,South,P02,Services,1,10
+S01780,25/10/2025,South,P01,Software,1,5
+S01781,25/08/2025,South,P02,Services,3,10
+S01782,28/01/2025,South,P01,Software,5,10
+S01783,22/11/2025,South,P02,services ,6,0
+S01784,30/05/2025,South,P02,Services,2,5
+S01785,04/04/2025,South,P03,Hardware,2,5
+S01786,15/06/2025,South,P03,Hardware,6,10
+S01787,17/12/2025,South,P02,Services,6,0
+S01788,24/10/2025,South,P03,Hardware,6,5
+S01789,12/03/2025,South,P01,Software,5,10
+S01790,30/07/2025,South,P02,services ,6,5
+S01791,22/04/2025,South,P01,Software,3,5
+S01792,14/10/2025,South,P01,Software,2,15
+S01793,09/02/2025,South,P02,Services,2,5
+S01794,03/09/2025,South,P01,Software,6,10
+S01795,05/07/2025,South,P03,Hardware,3,15
+S01796,25/09/2025,South,P03,Hardware,6,5
+S01797,05/06/2025,South,P03,hardware ,1,0
+S01798,07/03/2025,South,P01,Software,3,5
+S01799,06/03/2025,South,P02,Services,4,5
+S01800,06/08/2025,South,P01,Software,2,0
+S01801,05/09/2025,South,P01,Software,7,0
+S01802,25/02/2025,South,P01,Software,1,0
+S01803,02/03/2025,South,P02,Services,5,0
+S01804,04/06/2025,South,P01,software ,1,0
+S01805,05/11/2025,South,P01,Software,4,5
+S01806,10/12/2025,South,P01,Software,6,0
+S01807,16/03/2025,South,P01,Software,5,10
+S01808,24/03/2025,South,P02,Services,4,0
+S01809,24/10/2025,South,P01,Software,1,5
+S01810,09/04/2025,South,P03,Hardware,5,5
+S01811,03/01/2025,South,P03,hardware ,2,5
+S01812,29/12/2025,South,P03,Hardware,8,10
+S01813,29/10/2025,South,P03,Hardware,3,15
+S01814,24/02/2025,South,P03,Hardware,3,10
+S01815,06/08/2025,South,P02,Services,4,5
+S01816,27/02/2025,South,P02,Services,6,0
+S01817,26/02/2025,South,P02,Services,3,15
+S01818,27/12/2025,South,P02,services ,5,0
+S01819,17/06/2025,South,P01,Software,8,0
+S01820,26/05/2025,South,P02,Services,8,10
+S01821,16/08/2025,South,P03,Hardware,4,15
+S01822,08/08/2025,South,P02,Services,4,0
+S01823,14/12/2025,South,P02,Services,6,5
+S01824,12/12/2025,South,P01,Software,8,0
+S01825,13/08/2025,South,P02,services ,2,0
+S01826,22/07/2025,South,P01,Software,7,0
+S01827,28/03/2025,South,P03,Hardware,2,10
+S01828,23/06/2025,South,P01,Software,4,15
+S01829,30/04/2025,South,P01,Software,7,15
+S01830,25/10/2025,South,P02,Services,5,15
+S01831,01/09/2025,South,P02,Services,7,15
+S01832,23/05/2025,South,P03,hardware ,3,15
+S01833,04/03/2025,South,P01,Software,5,15
+S01834,29/04/2025,South,P02,Services,3,0
+S01835,28/01/2025,South,P01,Software,2,15
+S01836,14/01/2025,South,P03,Hardware,3,15
+S01837,14/12/2025,South,P03,Hardware,6,5
+S01838,15/11/2025,South,P02,Services,2,0
+S01839,24/09/2025,South,P03,hardware ,8,15
+S01840,31/05/2025,South,P01,Software,8,15
+S01841,14/05/2025,South,P03,Hardware,6,0
+S01842,09/08/2025,South,P01,Software,2,15
+S01843,11/06/2025,South,P02,Services,7,15
+S01844,19/01/2025,South,P02,Services,1,5
+S01845,04/12/2025,South,P03,Hardware,5,5
+S01846,09/08/2025,South,P02,services ,3,10
+S01847,19/07/2025,South,P03,Hardware,8,0
+S01848,12/12/2025,South,P03,Hardware,8,15
+S01849,15/10/2025,South,P02,Services,3,0
+S01850,15/05/2025,South,P02,Services,8,15
+S01851,13/12/2025,South,P03,Hardware,6,10
+S01852,01/02/2025,South,P02,Services,1,0
+S01853,07/07/2025,South,P01,software ,6,0
+S01854,24/06/2025,South,P03,Hardware,7,0
+S01855,26/06/2025,South,P02,Services,6,15
+S01856,29/01/2025,South,P02,Services,4,5
+S01857,28/11/2025,South,P01,Software,5,0
+S01858,03/02/2025,South,P03,Hardware,5,0
+S01859,28/03/2025,South,P02,Services,1,10
+S01860,24/08/2025,South,P01,software ,7,15
+S01861,11/01/2025,South,P02,Services,8,0
+S01862,13/07/2025,South,P02,Services,7,10
+S01863,20/02/2025,South,P03,Hardware,8,0
+S01864,12/12/2025,South,P03,Hardware,4,10
+S01865,15/09/2025,South,P02,Services,6,5
+S01866,03/06/2025,South,P03,Hardware,6,15
+S01867,12/09/2025,South,P01,software ,2,5
+S01868,16/05/2025,South,P02,Services,1,10
+S01869,25/07/2025,South,P03,Hardware,4,0
+S01870,24/10/2025,South,P03,Hardware,2,10
+S01871,04/02/2025,South,P02,Services,8,15
+S01872,27/06/2025,South,P01,Software,2,10
+S01873,03/06/2025,South,P03,Hardware,7,10
+S01874,01/08/2025,South,P01,software ,7,10
+S01875,21/09/2025,South,P03,Hardware,8,5
+S01876,18/11/2025,South,P01,Software,3,15
+S01877,05/12/2025,South,P01,Software,8,10
+S01878,30/09/2025,South,P03,Hardware,7,0
+S01879,13/04/2025,South,P03,Hardware,6,15
+S01880,04/05/2025,South,P01,Software,3,10
+S01881,30/07/2025,South,P02,services ,6,0
+S01882,15/04/2025,South,P03,Hardware,7,10
+S01883,27/11/2025,South,P02,Services,3,10
+S01884,04/11/2025,South,P03,Hardware,4,15
+S01885,28/02/2025,South,P01,Software,3,5
+S01886,06/05/2025,South,P01,Software,5,15
+S01887,14/10/2025,South,P02,Services,7,15
+S01888,19/01/2025,South,P03,hardware ,4,5
+S01889,11/03/2025,South,P02,Services,1,10
+S01890,04/12/2025,South,P02,Services,3,0
+S01891,06/09/2025,South,P03,Hardware,1,0
+S01892,10/06/2025,South,P01,Software,5,0
+S01893,06/07/2025,South,P02,Services,2,15
+S01894,13/03/2025,South,P03,Hardware,4,0
+S01895,14/09/2025,South,P03,hardware ,2,10
+S01896,16/02/2025,South,P02,Services,4,0
+S01897,18/06/2025,South,P02,Services,7,5
+S01898,22/04/2025,South,P02,Services,3,0
+S01899,20/04/2025,South,P01,Software,5,15
+S01900,11/05/2025,South,P02,Services,1,15
+S01901,11/07/2025,South,P03,Hardware,2,10
+S01902,05/08/2025,South,P03,hardware ,8,5
+S01903,16/03/2025,South,P02,Services,6,15
+S01904,08/07/2025,South,P03,Hardware,5,0
+S01905,07/11/2025,South,P03,Hardware,1,0
+S01906,10/12/2025,South,P03,Hardware,4,10
+S01907,16/07/2025,South,P03,Hardware,5,10
+S01908,04/03/2025,South,P03,Hardware,4,15
+S01909,05/01/2025,South,P02,services ,7,10
+S01910,16/02/2025,South,P02,Services,4,10
+S01911,24/03/2025,South,P01,Software,8,10
+S01912,28/07/2025,South,P03,Hardware,1,10
+S01913,09/09/2025,South,P01,Software,8,15
+S01914,05/08/2025,South,P02,Services,2,5
+S01915,14/05/2025,South,P03,Hardware,2,10
+S01916,05/11/2025,South,P02,services ,6,15
+S01917,15/01/2025,South,P03,Hardware,1,5
+S01918,16/08/2025,South,P03,Hardware,3,0
+S01919,13/04/2025,South,P02,Services,5,10
+S01920,12/02/2025,South,P03,Hardware,2,5
+S01921,22/09/2025,South,P01,Software,3,15
+S01922,20/08/2025,South,P02,Services,8,5
+S01923,30/03/2025,South,P02,services ,6,10
+S01924,13/02/2025,South,P01,Software,7,10
+S01925,21/07/2025,South,P01,Software,7,5
+S01926,12/01/2025,South,P01,Software,4,0
+S01927,12/04/2025,South,P02,Services,5,5
+S01928,25/07/2025,South,P01,Software,7,10
+S01929,15/02/2025,South,P01,Software,6,5
+S01930,02/03/2025,South,P03,hardware ,1,15
+S01931,11/12/2025,South,P02,Services,8,0
+S01932,15/04/2025,South,P01,Software,4,10
+S01933,11/09/2025,South,P02,Services,7,5
+S01934,16/04/2025,South,P02,Services,4,10
+S01935,13/12/2025,South,P03,Hardware,4,15
+S01936,29/07/2025,South,P01,Software,3,0
+S01937,15/05/2025,South,P02,services ,4,15
+S01938,09/07/2025,South,P01,Software,8,0
+S01939,29/08/2025,South,P01,Software,3,10
+S01940,23/07/2025,South,P03,Hardware,4,15
+S01941,05/08/2025,South,P03,Hardware,5,0
+S01942,13/10/2025,South,P01,Software,1,0
+S01943,01/05/2025,South,P02,Services,8,10
+S01944,10/12/2025,South,P03,hardware ,1,0
+S01945,16/09/2025,South,P02,Services,7,10
+S01946,10/12/2025,South,P02,Services,6,5
+S01947,22/01/2025,South,P03,Hardware,3,10
+S01948,15/09/2025,South,P01,Software,8,10
+S01949,09/03/2025,South,P02,Services,2,10
+S01950,29/09/2025,South,P03,Hardware,7,5
+S01951,01/03/2025,South,P02,services ,6,0
+S01952,13/09/2025,South,P01,Software,5,10
+S01953,25/05/2025,South,P02,Services,5,10
+S01954,10/06/2025,South,P03,Hardware,7,5
+S01955,09/09/2025,South,P02,Services,3,15
+S01956,07/04/2025,South,P01,Software,3,0
+S01957,04/04/2025,South,P01,Software,1,15
+S01958,25/03/2025,South,P02,services ,8,15
+S01959,11/09/2025,South,P01,Software,1,15
+S01960,30/12/2025,South,P02,Services,8,15
+S01961,27/02/2025,South,P02,Services,3,0
+S01962,17/02/2025,South,P02,Services,4,10
+S01963,28/03/2025,South,P01,Software,5,5
+S01964,03/01/2025,South,P03,Hardware,3,15
+S01965,07/05/2025,South,P01,software ,8,0
+S01966,14/01/2025,South,P02,Services,5,0
+S01967,11/07/2025,South,P02,Services,2,10
+S01968,15/01/2025,South,P01,Software,2,15
+S01969,04/12/2025,South,P03,Hardware,8,15
+S01970,18/05/2025,South,P03,Hardware,1,10
+S01971,02/12/2025,South,P01,Software,8,10
+S01972,19/10/2025,South,P03,hardware ,3,5
+S01973,26/11/2025,South,P01,Software,5,10
+S01974,06/02/2025,South,P01,Software,7,0
+S01975,11/05/2025,South,P02,Services,3,5
+S01976,15/02/2025,South,P02,Services,1,5
+S01977,18/07/2025,South,P01,Software,7,10
+S01978,01/12/2025,South,P03,Hardware,3,0
+S01979,09/09/2025,South,P02,services ,7,10
+S01980,05/11/2025,South,P03,Hardware,3,10
+S01981,19/02/2025,South,P03,Hardware,6,5
+S01982,17/08/2025,South,P02,Services,7,15
+S01983,16/10/2025,South,P02,Services,7,0
+S01984,08/07/2025,South,P02,Services,3,15
+S01985,07/08/2025,South,P03,Hardware,2,0
+S01986,24/06/2025,South,P03,hardware ,8,5
+S01987,18/12/2025,South,P03,Hardware,3,15
+S01988,19/11/2025,South,P03,Hardware,2,10
+S01989,12/08/2025,South,P02,Services,2,15
+S01990,18/03/2025,South,P02,Services,3,10
+S01991,25/09/2025,South,P01,Software,7,10
+S01992,25/01/2025,South,P03,Hardware,2,0
+S01993,25/02/2025,South,P03,hardware ,7,15
+S01994,26/08/2025,South,P01,Software,5,10
+S01995,27/10/2025,South,P02,Services,2,0
+S01996,05/12/2025,South,P01,Software,8,5
+S01997,21/07/2025,South,P01,Software,1,0
+S01998,27/12/2025,South,P02,Services,5,10
+S01999,21/08/2025,South,P03,Hardware,8,10
+S02000,06/04/2025,South,P02,services ,4,5
+S02001,06/11/2025,South,P01,Software,5,0
+S02002,01/10/2025,South,P02,Services,1,0
+S02003,01/03/2025,South,P02,Services,1,5
+S02004,02/09/2025,South,P03,Hardware,8,15
+S02005,05/11/2025,South,P03,Hardware,8,10
+S02006,12/11/2025,South,P03,Hardware,6,15
+S02007,14/02/2025,South,P02,services ,3,5
+S02008,08/04/2025,South,P01,Software,2,0
+S02009,07/04/2025,South,P03,Hardware,1,5
+S02010,29/11/2025,South,P02,Services,3,5
+S02011,17/11/2025,South,P02,Services,4,0
+S02012,26/08/2025,South,P02,Services,3,15
+S02013,12/01/2025,South,P02,Services,2,5
+S02014,26/12/2025,South,P01,software ,8,15
+S02015,11/01/2025,South,P02,Services,8,5
+S02016,31/05/2025,South,P01,Software,7,0
+S02017,05/01/2025,South,P02,Services,2,15
+S02018,11/09/2025,South,P02,Services,5,0
+S02019,24/07/2025,South,P02,Services,8,15
+S02020,01/02/2025,South,P01,Software,1,15
+S02021,11/06/2025,South,P03,hardware ,2,10
+S02022,02/08/2025,South,P03,Hardware,8,0
+S02023,15/11/2025,South,P02,Services,6,15
+S02024,12/08/2025,South,P03,Hardware,1,5
+S02025,09/04/2025,South,P02,Services,8,10
+S02026,29/04/2025,South,P02,Services,4,10
+S02027,03/12/2025,South,P03,Hardware,8,5
+S02028,31/12/2025,South,P02,services ,7,15
+S02029,01/12/2025,South,P03,Hardware,6,15
+S02030,15/11/2025,South,P01,Software,4,10
+S02031,14/02/2025,South,P03,Hardware,8,5
+S02032,13/04/2025,South,P01,Software,3,15
+S02033,01/08/2025,South,P01,Software,8,10
+S02034,18/04/2025,South,P01,Software,1,0
+S02035,14/05/2025,South,P02,services ,6,5
+S02036,15/09/2025,South,P01,Software,1,0
+S02037,09/08/2025,South,P02,Services,2,5
+S02038,15/10/2025,South,P01,Software,4,15
+S02039,24/06/2025,South,P02,Services,6,0
+S02040,17/05/2025,South,P03,Hardware,3,0
+S02041,26/01/2025,South,P03,Hardware,8,15
+S02042,24/02/2025,South,P01,software ,2,0
+S02043,23/02/2025,South,P03,Hardware,3,0
+S02044,05/07/2025,South,P01,Software,3,10
+S02045,15/08/2025,South,P03,Hardware,8,0
+S02046,28/11/2025,South,P01,Software,6,10
+S02047,04/03/2025,South,P01,Software,4,15
+S02048,04/01/2025,South,P02,Services,4,15
+S02049,27/05/2025,South,P02,services ,3,0
+S02050,10/07/2025,South,P02,Services,7,10
+S02051,07/12/2025,South,P03,Hardware,4,5
+S02052,04/08/2025,South,P03,Hardware,4,5
+S02053,31/07/2025,South,P02,Services,7,15
+S02054,16/12/2025,South,P03,Hardware,6,0
+S02055,16/03/2025,South,P02,Services,1,0
+S02056,23/06/2025,South,P01,software ,6,15
+S02057,11/08/2025,South,P01,Software,1,15
+S02058,05/12/2025,South,P01,Software,3,0
+S02059,05/12/2025,South,P03,Hardware,5,15
+S02060,15/12/2025,South,P02,Services,5,10
+S02061,05/01/2025,South,P02,Services,5,5
+S02062,26/07/2025,South,P03,Hardware,8,5
+S02063,16/11/2025,South,P03,hardware ,8,10
+S02064,27/07/2025,South,P03,Hardware,4,10
+S02065,19/01/2025,South,P01,Software,6,15
+S02066,06/03/2025,South,P03,Hardware,5,5
+S02067,19/09/2025,South,P01,Software,5,10
+S02068,23/03/2025,South,P03,Hardware,1,0
+S02069,31/10/2025,South,P03,Hardware,5,5
+S02070,05/08/2025,South,P02,services ,2,0
+S02071,13/05/2025,South,P02,Services,6,0
+S02072,30/11/2025,South,P01,Software,2,15
+S02073,21/10/2025,South,P02,Services,1,15
+S02074,01/05/2025,South,P02,Services,4,10
+S02075,26/05/2025,South,P02,Services,3,15
+S02076,07/05/2025,South,P03,Hardware,2,10
+S02077,26/10/2025,South,P03,hardware ,4,10
+S02078,20/02/2025,South,P02,Services,3,15
+S02079,11/02/2025,South,P02,Services,2,0
+S02080,08/03/2025,South,P02,Services,8,5
+S02081,09/02/2025,South,P02,Services,6,15
+S02082,14/10/2025,South,P03,Hardware,7,10
+S02083,13/09/2025,South,P03,Hardware,7,15
+S02084,08/09/2025,South,P03,hardware ,7,5
+S02085,16/09/2025,South,P01,Software,3,15
+S02086,23/08/2025,South,P03,Hardware,3,0
+S02087,19/04/2025,South,P03,Hardware,8,15
+S02088,22/03/2025,South,P01,Software,6,0
+S02089,29/07/2025,South,P03,Hardware,2,0
+S02090,20/10/2025,South,P02,Services,5,0
+S02091,20/03/2025,South,P03,hardware ,2,10
+S02092,11/07/2025,South,P02,Services,5,10
+S02093,15/01/2025,South,P02,Services,3,5
+S02094,04/08/2025,South,P03,Hardware,1,10
+S02095,21/04/2025,South,P02,Services,3,15
+S02096,04/03/2025,South,P01,Software,6,0
+S02097,02/08/2025,South,P01,Software,8,10
+S02098,20/08/2025,South,P03,hardware ,6,15
+S02099,07/11/2025,South,P02,Services,3,5
+S02100,22/11/2025,South,P03,Hardware,8,15
+S02101,18/08/2025,South,P03,Hardware,3,10
+S02102,16/11/2025,South,P01,Software,7,15
+S02103,22/07/2025,South,P01,Software,6,0
+S02104,15/08/2025,South,P03,Hardware,5,0
+S02105,29/12/2025,South,P01,software ,1,10
+S02106,27/11/2025,South,P03,Hardware,2,0
+S02107,13/11/2025,South,P01,Software,1,5
+S02108,15/09/2025,South,P02,Services,1,0
+S02109,30/09/2025,South,P03,Hardware,3,0
+S02110,16/04/2025,South,P02,Services,4,15
+S02111,01/10/2025,South,P01,Software,6,15
+S02112,24/01/2025,South,P03,hardware ,8,0
+S02113,12/08/2025,South,P02,Services,3,15
+S02114,28/09/2025,South,P01,Software,6,15
+S02115,16/02/2025,South,P02,Services,2,0
+S02116,28/03/2025,South,P03,Hardware,5,5
+S02117,11/05/2025,South,P01,Software,2,5
+S02118,28/07/2025,South,P02,Services,3,0
+S02119,16/06/2025,South,P03,hardware ,3,0
+S02120,30/01/2025,South,P03,Hardware,5,15
+S02121,13/06/2025,South,P01,Software,3,15
+S02122,13/05/2025,South,P02,Services,7,0
+S02123,14/04/2025,South,P01,Software,4,5
+S02124,18/09/2025,South,P02,Services,7,0
+S02125,01/02/2025,South,P02,Services,6,15
+S02126,28/07/2025,South,P03,hardware ,2,15
+S02127,28/07/2025,South,P01,Software,4,0
+S02128,11/10/2025,South,P02,Services,2,5
+S02129,30/11/2025,South,P03,Hardware,3,10
+S02130,28/07/2025,South,P03,Hardware,8,0
+S02131,14/09/2025,South,P03,Hardware,4,5
+S02132,04/10/2025,South,P02,Services,3,5
+S02133,05/08/2025,South,P03,hardware ,8,0
+S02134,26/08/2025,South,P01,Software,5,5
+S02135,31/01/2025,South,P01,Software,8,10
+S02136,09/05/2025,South,P03,Hardware,7,10
+S02137,19/04/2025,South,P03,Hardware,5,0
+S02138,01/10/2025,South,P01,Software,2,10
+S02139,22/07/2025,South,P01,Software,2,5
+S02140,12/10/2025,South,P03,hardware ,5,15
+S02141,09/11/2025,South,P01,Software,6,10
+S02142,14/05/2025,South,P03,Hardware,8,10
+S02143,06/12/2025,South,P01,Software,6,10
+S02144,24/08/2025,South,P01,Software,6,0
+S02145,10/03/2025,South,P03,Hardware,1,15
+S02146,05/01/2025,South,P01,Software,3,15
+S02147,23/12/2025,South,P03,hardware ,8,15
+S02148,11/02/2025,South,P03,Hardware,2,0
+S02149,16/08/2025,South,P03,Hardware,2,10
+S02150,04/11/2025,South,P02,Services,6,15
+S02151,23/12/2025,South,P01,Software,1,0
+S02152,09/07/2025,South,P02,Services,4,15
+S02153,24/04/2025,South,P01,Software,1,10
+S02154,30/12/2025,South,P03,hardware ,6,5
+S02155,11/11/2025,South,P01,Software,5,5
+S02156,10/09/2025,South,P01,Software,6,0
+S02157,10/09/2025,South,P02,Services,4,0
+S02158,23/11/2025,South,P01,Software,7,0
+S02159,19/10/2025,South,P02,Services,8,5
+S02160,10/04/2025,South,P03,Hardware,3,0
+S02161,07/03/2025,South,P03,hardware ,2,5
+S02162,19/10/2025,South,P02,Services,4,10
+S02163,14/12/2025,South,P01,Software,1,10
+S02164,14/10/2025,South,P03,Hardware,8,0
+S02165,25/11/2025,South,P02,Services,1,10
+S02166,28/07/2025,South,P02,Services,5,0
+S02167,23/09/2025,South,P03,Hardware,8,15
+S02168,22/09/2025,South,P02,services ,1,5
+S02169,23/05/2025,South,P01,Software,7,15
+S02170,03/01/2025,South,P02,Services,7,5
+S02171,11/02/2025,South,P02,Services,1,5
+S02172,05/08/2025,South,P03,Hardware,2,5
+S02173,26/03/2025,South,P01,Software,6,10
+S02174,17/11/2025,South,P01,Software,2,0
+S02175,10/08/2025,South,P02,services ,1,10
+S02176,07/05/2025,South,P02,Services,2,15
+S02177,24/06/2025,South,P01,Software,1,10
+S02178,02/05/2025,South,P03,Hardware,2,15
+S02179,17/11/2025,South,P01,Software,8,0
+S02180,01/02/2025,South,P01,Software,1,15
+S02181,22/12/2025,South,P02,Services,2,5
+S02182,15/08/2025,South,P01,software ,1,10
+S02183,17/11/2025,South,P03,Hardware,7,0
+S02184,13/12/2025,South,P01,Software,1,0
+S02185,15/07/2025,South,P02,Services,7,0
+S02186,30/07/2025,South,P03,Hardware,4,0
+S02187,16/07/2025,South,P02,Services,8,15
+S02188,14/11/2025,South,P03,Hardware,2,10
+S02189,12/12/2025,South,P03,hardware ,1,15
+S02190,18/06/2025,South,P03,Hardware,4,0
+S02191,07/01/2025,South,P01,Software,2,5
+S02192,06/03/2025,South,P03,Hardware,5,10
+S02193,04/09/2025,South,P02,Services,8,5
+S02194,12/03/2025,South,P01,Software,1,0
+S02195,09/06/2025,South,P01,Software,7,10
+S02196,26/10/2025,South,P02,services ,3,5
+S02197,08/06/2025,South,P02,Services,6,10
+S02198,05/01/2025,South,P02,Services,3,0
+S02199,17/09/2025,South,P01,Software,1,15
+S02200,11/04/2025,South,P02,Services,4,5
+S02201,24/06/2025,South,P01,Software,4,15
+S02202,21/12/2025,South,P03,Hardware,8,10
+S02203,17/10/2025,South,P03,hardware ,6,10
+S02204,18/06/2025,South,P02,Services,3,0
+S02205,22/01/2025,South,P02,Services,8,5
+S02206,24/11/2025,South,P01,Software,4,5
+S02207,16/11/2025,South,P02,Services,4,5
+S02208,19/06/2025,South,P02,Services,7,5
+S02209,05/04/2025,South,P02,Services,1,10
+S02210,07/02/2025,South,P01,software ,6,0
+S02211,28/02/2025,South,P03,Hardware,3,10
+S02212,10/04/2025,South,P02,Services,6,0
+S02213,12/04/2025,South,P01,Software,4,10
+S02214,23/04/2025,South,P01,Software,5,5
+S02215,11/10/2025,South,P02,Services,4,5
+S02216,12/01/2025,South,P01,Software,3,10
+S02217,11/01/2025,South,P01,software ,3,15
+S02218,26/02/2025,South,P03,Hardware,6,5
+S02219,22/08/2025,South,P02,Services,4,10
+S02220,05/12/2025,South,P02,Services,3,15
+S02221,03/02/2025,South,P03,Hardware,2,5
+S02222,08/04/2025,South,P01,Software,4,15
+S02223,11/07/2025,South,P03,Hardware,6,15
+S02224,06/05/2025,South,P03,hardware ,1,5
+S02225,31/05/2025,South,P03,Hardware,3,10
+S02226,28/01/2025,South,P01,Software,5,5
+S02227,27/10/2025,South,P03,Hardware,8,5
+S02228,11/02/2025,South,P03,Hardware,8,0
+S02229,18/09/2025,South,P01,Software,7,10
+S02230,23/09/2025,South,P02,Services,8,5
+S02231,31/12/2025,South,P02,services ,6,15
+S02232,11/09/2025,South,P03,Hardware,8,10
+S02233,25/07/2025,South,P03,Hardware,1,5
+S02234,14/04/2025,South,P01,Software,8,5
+S02235,22/04/2025,South,P02,Services,5,15
+S02236,20/10/2025,South,P02,Services,3,10
+S02237,09/10/2025,South,P02,Services,2,5
+S02238,01/06/2025,South,P01,software ,8,10
+S02239,26/10/2025,South,P01,Software,1,15
+S02240,15/11/2025,South,P03,Hardware,6,15
+S02241,28/08/2025,South,P02,Services,7,15
+S02242,12/09/2025,South,P02,Services,6,10
+S02243,13/01/2025,South,P02,Services,3,15
+S02244,16/05/2025,South,P01,Software,2,10
+S02245,31/05/2025,South,P01,software ,2,10
+S02246,20/02/2025,South,P01,Software,2,0
+S02247,20/01/2025,South,P02,Services,4,10
+S02248,12/12/2025,South,P01,Software,6,10
+S02249,16/12/2025,South,P02,Services,5,5
+S02250,06/11/2025,South,P03,Hardware,3,10
+S02251,03/06/2025,South,P01,Software,5,10
+S02252,27/07/2025,South,P02,services ,1,15
+S02253,20/09/2025,South,P03,Hardware,3,15
+S02254,27/04/2025,South,P01,Software,4,15
+S02255,22/09/2025,South,P01,Software,8,15
+S02256,13/02/2025,South,P02,Services,6,5
+S02257,24/12/2025,South,P02,Services,7,5
+S02258,19/08/2025,South,P02,Services,1,10
+S02259,23/10/2025,South,P01,software ,3,10
+S02260,05/01/2025,South,P03,Hardware,8,10
+S02261,26/04/2025,South,P02,Services,7,15
+S02262,26/07/2025,South,P03,Hardware,5,10
+S02263,12/01/2025,South,P03,Hardware,1,5
+S02264,19/06/2025,South,P01,Software,7,15
+S02265,20/07/2025,South,P01,Software,2,15
+S02266,01/09/2025,South,P01,software ,2,10
+S02267,20/08/2025,South,P03,Hardware,5,0
+S02268,23/02/2025,South,P01,Software,3,0
+S02269,05/11/2025,South,P03,Hardware,8,0
+S02270,12/04/2025,South,P01,Software,2,15
+S02271,16/04/2025,South,P02,Services,4,10
+S02272,26/09/2025,South,P03,Hardware,2,15
+S02273,08/07/2025,South,P01,software ,1,5
+S02274,30/07/2025,South,P02,Services,7,5
+S02275,08/03/2025,South,P01,Software,7,15
+S02276,05/02/2025,South,P03,Hardware,7,5
+S02277,16/04/2025,South,P01,Software,5,15
+S02278,07/12/2025,South,P03,Hardware,8,5
+S02279,22/10/2025,South,P03,Hardware,5,5
+S02280,17/12/2025,South,P03,hardware ,8,10
+S02281,04/01/2025,South,P01,Software,3,15
+S02282,24/07/2025,South,P01,Software,4,10
+S02283,09/09/2025,South,P03,Hardware,8,15
+S02284,21/01/2025,South,P03,Hardware,2,10
+S02285,22/08/2025,South,P03,Hardware,6,10
+S02286,10/11/2025,South,P02,Services,3,15
+S02287,02/04/2025,South,P01,software ,7,15
+S02288,04/12/2025,South,P02,Services,3,0
+S02289,24/12/2025,South,P02,Services,1,5
+S02290,21/05/2025,South,P01,Software,5,0
+S02291,22/04/2025,South,P03,Hardware,8,15
+S02292,04/03/2025,South,P03,Hardware,6,0
+S02293,16/09/2025,South,P01,Software,6,15
+S02294,26/03/2025,South,P02,services ,5,5
+S02295,23/01/2025,South,P03,Hardware,8,0
+S02296,24/11/2025,South,P01,Software,8,15
+S02297,24/07/2025,South,P02,Services,4,15
+S02298,06/01/2025,South,P01,Software,5,0
+S02299,11/03/2025,South,P03,Hardware,6,15
+S02300,25/08/2025,South,P02,Services,2,0
+S02301,03/12/2025,South,P03,hardware ,4,15
+S02302,30/08/2025,South,P01,Software,5,5
+S02303,10/01/2025,South,P01,Software,2,5
+S02304,05/03/2025,South,P02,Services,7,5
+S02305,10/12/2025,South,P01,Software,1,10
+S02306,14/08/2025,South,P01,Software,6,5
+S02307,18/01/2025,South,P01,Software,4,15
+S02308,25/01/2025,South,P03,hardware ,2,15
+S02309,07/06/2025,South,P03,Hardware,8,0
+S02310,03/01/2025,South,P03,Hardware,1,15
+S02311,08/05/2025,South,P01,Software,6,5
+S02312,16/02/2025,South,P01,Software,1,15
+S02313,08/01/2025,South,P01,Software,6,5
+S02314,09/12/2025,South,P03,Hardware,2,5
+S02315,07/12/2025,South,P01,software ,3,5
+S02316,01/08/2025,South,P01,Software,2,10
+S02317,15/10/2025,South,P02,Services,4,5
+S02318,22/07/2025,South,P03,Hardware,7,0
+S02319,20/04/2025,South,P01,Software,2,10
+S02320,30/03/2025,South,P02,Services,1,15
+S02321,11/06/2025,South,P03,Hardware,1,15
+S02322,23/08/2025,South,P01,software ,4,0
+S02323,23/05/2025,South,P03,Hardware,6,0
+S02324,22/04/2025,South,P01,Software,7,10
+S02325,13/09/2025,South,P03,Hardware,2,5
+S02326,18/02/2025,South,P02,Services,6,15
+S02327,22/12/2025,South,P03,Hardware,3,10
+S02328,22/11/2025,South,P01,Software,6,15
+S02329,21/06/2025,South,P01,software ,1,15
+S02330,19/09/2025,South,P02,Services,4,0
+S02331,11/01/2025,South,P01,Software,2,10
+S02332,08/08/2025,South,P01,Software,4,0
+S02333,12/03/2025,South,P01,Software,6,15
+S02334,14/04/2025,South,P02,Services,3,15
+S02335,25/11/2025,South,P01,Software,1,5
+S02336,03/11/2025,South,P03,hardware ,8,10
+S02337,23/05/2025,South,P01,Software,6,0
+S02338,01/08/2025,South,P03,Hardware,5,0
+S02339,19/06/2025,South,P01,Software,6,5
+S02340,04/10/2025,South,P01,Software,1,5
+S02341,23/12/2025,South,P03,Hardware,4,15
+S02342,14/06/2025,South,P03,Hardware,3,15
+S02343,04/01/2025,South,P03,hardware ,2,15
+S02344,09/04/2025,South,P01,Software,1,5
+S02345,06/03/2025,South,P01,Software,2,5
+S02346,09/10/2025,South,P03,Hardware,4,5
+S02347,10/02/2025,South,P03,Hardware,7,15
+S02348,26/03/2025,South,P02,Services,4,5
+S02349,01/04/2025,South,P02,Services,4,10
+S02350,23/10/2025,South,P02,services ,8,5
+S02351,04/09/2025,South,P02,Services,2,10
+S02352,13/07/2025,South,P02,Services,3,15
+S02353,05/08/2025,South,P02,Services,7,5
+S02354,11/01/2025,South,P02,Services,7,15
+S02355,03/06/2025,South,P01,Software,3,5
+S02356,14/07/2025,South,P02,Services,8,10
+S02357,26/05/2025,South,P02,services ,7,15
+S02358,20/06/2025,South,P01,Software,3,15
+S02359,21/03/2025,South,P01,Software,4,0
+S02360,14/09/2025,South,P01,Software,6,15
+S02361,01/08/2025,South,P02,Services,7,10
+S02362,08/09/2025,South,P02,Services,5,0
+S02363,20/01/2025,South,P02,Services,2,15
+S02364,25/03/2025,South,P03,hardware ,4,15
+S02365,28/06/2025,South,P02,Services,8,10
+S02366,30/01/2025,South,P03,Hardware,7,15
+S02367,07/05/2025,South,P03,Hardware,4,15
+S02368,05/07/2025,South,P01,Software,1,5
+S02369,06/11/2025,South,P02,Services,8,5
+S02370,07/05/2025,South,P02,Services,3,0
+S02371,17/02/2025,South,P01,software ,7,15
+S02372,28/10/2025,South,P03,Hardware,2,5
+S02373,26/03/2025,South,P02,Services,7,10
+S02374,04/06/2025,South,P03,Hardware,7,10
+S02375,30/07/2025,South,P03,Hardware,2,0
+S02376,21/10/2025,South,P03,Hardware,6,5
+S02377,18/04/2025,South,P02,Services,7,10
+S02378,28/03/2025,South,P01,software ,8,0
+S02379,05/02/2025,South,P01,Software,7,15
+S02380,28/05/2025,South,P03,Hardware,7,5
+S02381,11/07/2025,South,P01,Software,3,5
+S02382,07/09/2025,South,P01,Software,3,0
+S02383,18/10/2025,South,P02,Services,4,5
+S02384,31/01/2025,South,P01,Software,3,5
+S02385,29/07/2025,South,P02,services ,8,0
+S02386,27/03/2025,South,P03,Hardware,2,10
+S02387,13/07/2025,South,P01,Software,2,10
+S02388,25/06/2025,South,P01,Software,1,5
+S02389,06/09/2025,South,P02,Services,2,0
+S02390,17/05/2025,South,P01,Software,1,0
+S02391,19/04/2025,South,P01,Software,1,15
+S02392,24/09/2025,South,P03,hardware ,5,15
+S02393,22/06/2025,South,P02,Services,7,10
+S02394,16/12/2025,South,P02,Services,6,10
+S02395,04/07/2025,South,P01,Software,7,15
+S02396,30/01/2025,South,P03,Hardware,6,10
+S02397,02/01/2025,South,P01,Software,8,15
+S02398,13/03/2025,South,P03,Hardware,1,0
+S02399,24/05/2025,South,P03,hardware ,4,10
+S02400,13/11/2025,South,P02,Services,8,15
+S02401,07/04/2025,South,P03,Hardware,1,10
+S02402,21/11/2025,South,P01,Software,6,0
+S02403,16/06/2025,South,P03,Hardware,8,5
+S02404,06/09/2025,South,P03,Hardware,7,0
+S02405,08/08/2025,South,P02,Services,8,0
+S02406,17/07/2025,South,P03,hardware ,5,5
+S02407,15/03/2025,South,P03,Hardware,1,5
+S02408,14/02/2025,South,P02,Services,5,15
+S02409,17/08/2025,South,P01,Software,2,15
+S02410,04/10/2025,South,P03,Hardware,4,5
+S02411,29/03/2025,South,P01,Software,2,0
+S02412,15/01/2025,South,P02,Services,3,10
+S02413,24/05/2025,South,P02,services ,4,10
+S02414,01/09/2025,South,P03,Hardware,2,5
+S02415,21/11/2025,South,P03,Hardware,8,0
+S02416,20/06/2025,South,P03,Hardware,4,0
+S02417,25/06/2025,South,P03,Hardware,7,15
+S02418,25/11/2025,South,P03,Hardware,7,5
+S02419,13/05/2025,South,P01,Software,2,10
+S02420,27/02/2025,South,P01,software ,2,10
+S02421,31/10/2025,South,P03,Hardware,4,0
+S02422,08/07/2025,South,P03,Hardware,3,10
+S02423,23/10/2025,South,P02,Services,1,10
+S02424,30/10/2025,South,P01,Software,4,15
+S02425,13/06/2025,South,P02,Services,6,5
+S02426,06/12/2025,South,P03,Hardware,4,0
+S02427,05/01/2025,South,P02,services ,8,10
+S02428,01/06/2025,South,P01,Software,4,15
+S02429,22/08/2025,South,P03,Hardware,3,10
+S02430,07/12/2025,South,P01,Software,1,10
+S02431,15/09/2025,South,P02,Services,2,10
+S02432,21/10/2025,South,P03,Hardware,8,5
+S02433,30/05/2025,South,P02,Services,7,0
+S02434,20/03/2025,South,P02,services ,4,5
+S02435,27/01/2025,South,P03,Hardware,3,15
+S02436,20/07/2025,South,P03,Hardware,5,5
+S02437,08/10/2025,South,P01,Software,7,10
+S02438,14/12/2025,South,P02,Services,8,10
+S02439,20/07/2025,South,P02,Services,2,10
+S02440,23/12/2025,South,P02,Services,4,15
+S02441,09/03/2025,South,P01,software ,6,0
+S02442,05/06/2025,South,P03,Hardware,8,5
+S02443,12/03/2025,South,P03,Hardware,8,15
+S02444,16/03/2025,South,P02,Services,4,5
+S02445,11/04/2025,South,P03,Hardware,1,10
+S02446,22/10/2025,South,P03,Hardware,2,5
+S02447,07/08/2025,South,P02,Services,3,0
+S02448,02/07/2025,South,P01,software ,8,5
+S02449,02/03/2025,South,P01,Software,6,15
+S02450,18/11/2025,South,P01,Software,7,5
+S02451,02/03/2025,South,P01,Software,4,15
+S02452,04/06/2025,South,P02,Services,3,15
+S02453,10/12/2025,South,P03,Hardware,2,15
+S02454,15/07/2025,South,P03,Hardware,5,15
+S02455,06/01/2025,South,P02,services ,2,0
+S02456,04/03/2025,South,P01,Software,8,5
+S02457,28/10/2025,South,P01,Software,8,10
+S02458,18/02/2025,South,P03,Hardware,3,15
+S02459,27/11/2025,South,P02,Services,7,10
+S02460,06/03/2025,South,P03,Hardware,2,10
+S02461,03/10/2025,South,P01,Software,3,15
+S02462,11/01/2025,South,P03,hardware ,7,15
+S02463,23/09/2025,South,P01,Software,2,5
+S02464,02/03/2025,South,P03,Hardware,3,5
+S02465,12/10/2025,South,P01,Software,8,10
+S02466,21/01/2025,South,P01,Software,3,5
+S02467,24/03/2025,South,P03,Hardware,2,10
+S02468,13/02/2025,South,P01,Software,2,10
+S02469,06/10/2025,South,P02,services ,3,15
+S02470,01/01/2025,South,P03,Hardware,4,10
+S02471,23/09/2025,South,P01,Software,5,15
+S02472,23/10/2025,South,P01,Software,8,10
+S02473,30/06/2025,South,P03,Hardware,4,0
+S02474,23/01/2025,South,P03,Hardware,4,0
+S02475,14/03/2025,South,P01,Software,5,5
+S02476,05/11/2025,South,P01,software ,4,10
+S02477,07/03/2025,South,P02,Services,7,0
+S02478,11/05/2025,South,P03,Hardware,5,15
+S02479,25/03/2025,South,P03,Hardware,7,15
+S02480,11/05/2025,South,P01,Software,7,5
+S02481,15/04/2025,South,P03,Hardware,2,10
+S02482,23/12/2025,South,P03,Hardware,4,10
+S02483,03/12/2025,South,P03,hardware ,3,15
+S02484,11/06/2025,South,P01,Software,7,15
+S02485,06/11/2025,South,P01,Software,4,0
+S02486,05/03/2025,South,P02,Services,2,15
+S02487,18/06/2025,South,P01,Software,2,10
+S02488,20/05/2025,South,P02,Services,3,5
+S02489,06/01/2025,South,P02,Services,2,15
+S02490,13/07/2025,South,P01,software ,2,0
+S02491,27/09/2025,South,P01,Software,5,15
+S02492,28/09/2025,South,P01,Software,6,10
+S02493,19/05/2025,South,P03,Hardware,2,0
+S02494,12/06/2025,South,P01,Software,7,5
+S02495,14/12/2025,South,P02,Services,7,15
+S02496,07/03/2025,South,P03,Hardware,5,0
+S02497,20/09/2025,South,P03,hardware ,3,5
+S02498,13/07/2025,South,P01,Software,5,0
+S02499,24/11/2025,South,P03,Hardware,6,5
+S02500,08/11/2025,South,P03,Hardware,7,15
+S01251,11/04/2025,South,P02,services ,3,5
+S01252,05/01/2025,South,P02,Services,3,15
+S01253,10/03/2025,South,P02,Services,6,15
+S01254,09/05/2025,South,P02,Services,1,15
+S01255,20/12/2025,South,P01,Software,3,0
+BAD1,,South,P01,software,2,0
